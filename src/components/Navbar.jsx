@@ -23,11 +23,7 @@ export default function Navbar() {
               src="/logo.png"
               alt="Nexus India"
               className="h-[42px] w-auto object-contain"
-              style={{
-                imageRendering: 'pixelated',
-                imageRendering: '-webkit-optimize-contrast',
-                imageRendering: 'crisp-edges'
-              }}
+              
             />
 
             <div className="flex items-center gap-8 text-[15px] text-[#2E2E2E]">
