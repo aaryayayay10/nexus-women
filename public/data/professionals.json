@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "name": "Priya Sharma",
+    "category": "Design",
+    "subtitle": "Graphic Designer",
+    "description": "We help you design and develop your next big idea.", 
+    "location": "Pune · Online",
+    "experience": 5,
+    "rating": 4.2,
+    "image": "/priya_sharma.jpg"
+  },  
+  {
+    "id": 2,
+    "name": "Reet Technologies",
+    "category": "Tech",
+    "subtitle": "Tech Company",
+    "description": "We help you design and develop your next big idea.",
+    "location": "Dattanagar, Pune, Maharashtra, India",
+    "experience": 6,
+    "rating": 4.2,
+    "image": "/priya_sharma.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Aarohi Designs",
+    "category": "Design",
+    "subtitle": "Brand Identity Expert",
+    "description": "I craft modern visual stories for brands.",
+    "location": "Mumbai, India",
+    "experience": 3,
+    "rating": 4.0,
+    "image": "/priya_sharma.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Priya Sharma",
+    "category": "Design",
+    "subtitle": "Graphic Designer",
+    "description": "We help you design and develop your next big idea.",
+    "location": "Pune · Online",
+    "experience": 5,
+    "rating": 4.2,
+    "image": "/priya_sharma.jpg"
+  }
+]

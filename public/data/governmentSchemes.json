@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Pradhan Mantri Matru Vandana Yojana",
+    "abbreviation": "(PMMVY)",
+    "color": "bg-[#DA0C81]",
+    "icon": "💳",
+    "link": "https://pmmvy.wcd.gov.in/",
+    "description": "A maternity benefit program providing financial assistance to pregnant women and lactating mothers."
+  },
+  {
+    "id": 2,
+    "name": "Trade Related Entrepreneurship Assistance and Development Scheme",
+    "abbreviation": "(TREAD)",
+    "color": "bg-[#5082C2]",
+    "icon": "🛡️",
+    "link": "https://www.bajajfinserv.in/tread-scheme",
+    "description": "The TREAD (Trade Related Entrepreneurship Assistance and Development) scheme aims to empower women entrepreneurs in India by providing financial support and skill development opportunities."
+  },
+  {
+    "id": 3,
+    "name": "Mahila Samridhi Yojana",
+    "abbreviation": "(MSY)",
+    "color": "bg-[#039855]",
+    "icon": "📦",
+    "link": "https://delhimahilasammanyojana.com/registration",
+    "description": "A scheme to empower women through self-employment and skill development."
+  },
+  {
+    "id": 4,
+    "name": "Pradhan Mantri MUDRA Yojana",
+    "abbreviation": "(PMMY)",
+    "color": "bg-[#D4B100]",
+    "icon": "⭐",
+    "link": "https://www.mudra.org.in/",
+    "description": "(PMMY) is a scheme launched by the Hon’ble Prime Minister on April 8, 2015 for providing loans up to Rs. 20 lakh (for those entrepreneurs who have availed and successfully repaid previous loans under the ‘Tarun’ category) to the non-corporate, non-farm small/micro enterprises. "
+  },
+  {
+    "id": 5,
+    "name": "Support to Training and Employment Programme for Women",
+    "abbreviation": "(STEP)",
+    "color": "bg-[#7B6BE6]",
+    "icon": "💼",
+    "link": "https://wcd.delhi.gov.in/scert/support-training-employment-women",
+    "description": "A program to provide skill training and employment opportunities to women."
+  },
+  {
+    "id": 6,
+    "name": "Beti Bachao Beti Padhao",
+    "abbreviation": "(BBBP)",
+    "color": "bg-[#0A73A1]",
+    "icon": "👧",
+    "link": "https://www.ibef.org/government-schemes/beti-bachao-beti-padhao",
+    "description": "A campaign to address the declining child sex ratio and promote girls' education."
+  }
+]

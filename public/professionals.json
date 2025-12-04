@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Priya Sharma",
+    "category": "Design",
+    "subtitle": "Graphic Designer",
+    "description": "A passionate, creative graphic designer based in Bengaluru, India, specializing in branding, socual media visuals, and digital illustration. With 4 years of professional experience, Priya combines artistic flair with strategic thinking to help businesses and individuals communicate their stories visually.",
+    "location": "Pune, India",
+    "experience": 4
+  },
+  {
+    "id": 2,
+    "name": "Reet Technologies",
+    "category": "Tech",
+    "subtitle": "Tech Company",
+    "description": "We help you design and develop your next big idea.",
+    "location": "Dattanagar, Pune",
+    "experience": 4
+  },
+  {
+    "id": 3,
+    "name": "Aarohi Designs",
+    "category": "Design",
+    "subtitle": "Brand Identity Expert",
+    "description": "I craft modern visual stories for brands.",
+    "location": "Mumbai, India",
+    "experience": 3
+  }
+]

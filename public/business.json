@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "Riya Mehta",
+    "business": "Tech Startup",
+    "category": "Startup Founder",
+    "subtitle": "Tech Startup",
+    "description": "Innovative tech solutions for women empowerment",
+    "location": "Mumbai, India",
+    "rating": 4.5,
+    "image": "/images/biz1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Shreya Gupta",
+    "business": "NGO Initiative",
+    "category": "NGO Founder",
+    "subtitle": "NGO Initiative",
+    "description": "Community development and education programs",
+    "location": "Delhi, India",
+    "rating": 4.8,
+    "image": "/images/biz2.jpg"
+  }
+]
